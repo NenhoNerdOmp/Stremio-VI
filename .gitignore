@@ -1,0 +1,8 @@
+# made by build.ps1
+/build/
+# compilers and SDKs you download
+/tools/
+# made by the mod while it runs (webview-data keeps the signed-in session: never share it)
+webview-data/
+logs/
+help-seen.txt
