@@ -1,0 +1,146 @@
+STREMIO VI
+Stremio inside the game: on the phone and on the TV, with the controller.
+=========================================================================
+
+
+WHAT YOU NEED
+
+- Windows 10 or 11 (64-bit).
+- Stremio for PC installed: www.stremio.com/downloads
+  The mod uses its player. You do not have to keep Stremio open.
+- A controller with A, B, X and Y buttons (XInput).
+- Your game already set up for mods, with a "mods" folder.
+
+
+HOW TO INSTALL
+
+1. Close the game.
+2. Copy these two to the game's "mods" folder:
+      StremioVI.dll
+      StremioVI         (the whole folder)
+3. Open the game. Done!
+
+
+ON THE PHONE
+
+1. Raise the phone.
+2. With the D-pad, go to the last app and press RIGHT.
+   The Stremio icon is now selected.
+3. Press A.
+
+   Shortcut: L3 + R3 together, with the phone in hand.
+   Y ....... turns the phone sideways (Y again turns it back)
+   View .... closes Stremio
+
+
+ON THE TV (game console)
+
+1. On the TV, turn on the CONSOLE (not the channels) and stay on the
+   Games tab.
+2. With the D-pad, go to the last game and press RIGHT.
+   The Stremio tile is now selected.
+3. Press A.
+
+   To go back to the console's games: press View, or press Start and
+   pick "Back to the console's games".
+   The player's full screen button covers the whole screen of the
+   game. B goes back to the TV.
+
+
+WATCH WHILE YOU WALK
+
+With Stremio open on the TV, hold RB and press B. You leave the console
+and the video keeps playing on the TV. The TV goes dark for about
+1 second and then turns on again by itself.
+
+   To control it again ... use the TV's console
+   To stop it ............ put the TV on the channels, turn the TV off
+                           or press RB + B away from it
+
+
+SIGNING IN TO YOUR ACCOUNT (only the first time)
+
+1. Click the profile picture at the top right, then "Log in / Sign up".
+2. The keyboard opens by itself. If you already have an account, press
+   B to close the keyboard and click the "Log in" button.
+3. Click each field and type the e-mail and the password of your
+   Stremio account.
+
+   Signing in through other sites is usually blocked inside the game.
+   Use your e-mail and password.
+   Stremio's language: click the profile picture, then "Settings".
+
+
+CONTROLS WHILE STREMIO IS OPEN
+
+   Left stick ............ moves the cursor (hold L3: slower)
+   A ..................... clicks
+   B ..................... goes back
+   D-pad ................. jumps between buttons and posters
+   Right stick ........... scrolls the page
+   X ..................... play / pause
+   LB / RB ............... seeks back / forward
+   LT / RT ............... volume down / up
+   Y ..................... turns the phone (phone only)
+   R3 .................... changes the layout (phone only)
+   RB + B ................ watch while you walk (TV only)
+   Start ................. options menu
+   View .................. closes Stremio
+
+   The cursor hides after 3 seconds without moving. Just move it and
+   it comes back.
+
+
+ON-SCREEN KEYBOARD
+
+   D-pad .... picks a key             LB / RB .. move the text cursor
+   A ........ types                   Start .... confirms
+   X ........ deletes                 B ........ closes the keyboard
+   Y ........ upper case (twice: locks it)
+
+
+IF SOMETHING GOES WRONG
+
+- The icon or the tile does not show up:
+  the mod was made for one specific version of the game. On any other
+  version it notices that and stays off, so that nothing breaks.
+- The video does not open, or there is no sound:
+  check that Stremio for PC is installed. If it is in a different
+  folder, write the path in StremioVI\StremioVI.ini, on the line
+  StremioFolder=
+- The picture is upside down with the phone sideways:
+  in StremioVI.ini, change it to FlipLandscape=1
+- The game got heavy with Stremio open:
+  in StremioVI.ini, lower it to FPS=24 and MaxResolution=960
+- The antivirus complained:
+  the mod is not digitally signed, so Windows may not trust it. Only
+  download it from the mod's page on GitHub and do not turn off your
+  protection. If in doubt, delete the mod, or build it yourself from
+  the source code.
+
+The other settings (cursor speed, volume of the game, shortcuts) are
+also in StremioVI\StremioVI.ini, with notes.
+
+
+HOW TO REMOVE
+
+Close the game and delete, from the "mods" folder, the file
+StremioVI.dll and the folder StremioVI. The game goes back to normal.
+To just turn it off without deleting: in StremioVI.ini, under
+[General], change it to Enabled=0
+
+
+GOOD TO KNOW
+
+- Fan project, unofficial. It is not affiliated with the Stremio team
+  or with the makers of the game. "Stremio" is a trademark of its
+  owners.
+- The mod does not include game files, movies, series or addons: it
+  only opens Stremio with your account. Use it at your own risk.
+- It does not change any file of the game. It stays in the "mods"
+  folder.
+- Sharing the mod with someone? Send them the original zip, never your
+  StremioVI folder: after you sign in, it keeps your session.
+- Free software, GNU GPL v3.0 or later (LICENSE.txt). The source code
+  is on the mod's page on GitHub. The phone part is based on
+  Pocket-iOS, by FaZeBuns (same license).
